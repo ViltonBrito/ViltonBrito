@@ -23,5 +23,5 @@ Profissional focado em transformar dados em decisões estratégicas e automatiza
 
 ### 📬 Vamos nos conectar?
 
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/vilton-brito-a2128520b/])
+- 💼 **LinkedIn:** [Vilton Brito](https://www.linkedin.com/in/vilton-brito-a2128520b)
 - 📧 **E-mail:** viltonprjunior@gmail.com
