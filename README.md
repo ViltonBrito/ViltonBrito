@@ -23,6 +23,20 @@ Profissional focado em transformar dados em decisões estratégicas e automatiza
 
 ---
 
+### 🎓 Certificações
+
+<p align="left">
+  <img src="./assets/badge-xperiun.png" height="88" alt="Xperiun Data & Analytics Specialist" title="Formação em Análise de Dados (150h) — Xperiun / UNIFATEC" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/badge-anbima-cpa.png" height="88" alt="ANBIMA CPA-10" title="CPA-10 — ANBIMA" />
+  <!--
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/badge-pl300.png" height="88" alt="Microsoft Certified: Power BI Data Analyst Associate (PL-300)" title="Microsoft Certified: Power BI Data Analyst Associate (PL-300)" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/badge-dp600.png" height="88" alt="Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)" title="Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)" />
+  -->
+</p>
+
+<sub><b>Data & Analytics Specialist (150h)</b> · Xperiun / UNIFATEC &nbsp;|&nbsp; <b>CPA-10</b> · ANBIMA</sub>
+
 ### 📬 Vamos nos conectar?
 
 - 💼 **LinkedIn:** [Vilton Brito](https://www.linkedin.com/in/vilton-brito-a2128520b)
