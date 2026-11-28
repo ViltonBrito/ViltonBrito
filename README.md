@@ -17,7 +17,7 @@ Profissional focado em transformar dados em decisões estratégicas e automatiza
 
 ### 🚀 Projetos em Destaque
 
-* ⚡ **[Pipeline Híbrido de RPA & Ingestão no Microsoft Fabric]([suspicious link removed])**  
+* ⚡ [**Pipeline Híbrido de RPA & Ingestão no Microsoft Fabric**](https://github.com/ViltonBrito/power-automate-report-pipeline-fabric)
   Automação corporativa com **Power Automate (Desktop e Cloud)** para extração de mais de 100 relatórios diários de sistemas legados IBM, sanitização de dados e ingestão automatizada no **Microsoft Fabric (OneLake / Lakehouse)**.  
   `Power Automate Desktop` `Power Automate Cloud` `Microsoft Fabric` `SharePoint` `RPA`
 
