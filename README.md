@@ -17,7 +17,9 @@ Profissional focado em transformar dados em decisões estratégicas e automatiza
 
 ### 🚀 Projetos em Destaque
 
-*(Em breve: aqui estarão os links para os projetos de BI, SQL, Python e Automação)*
+* ⚡ **[Pipeline Híbrido de RPA & Ingestão no Microsoft Fabric]([suspicious link removed])**  
+  Automação corporativa com **Power Automate (Desktop e Cloud)** para extração de mais de 100 relatórios diários de sistemas legados IBM, sanitização de dados e ingestão automatizada no **Microsoft Fabric (OneLake / Lakehouse)**.  
+  `Power Automate Desktop` `Power Automate Cloud` `Microsoft Fabric` `SharePoint` `RPA`
 
 ---
 
