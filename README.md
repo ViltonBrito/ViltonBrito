@@ -29,15 +29,6 @@ Profissional focado em transformar dados em decisões estratégicas e automatiza
     <img src="./assets/badge-xperiun.png" height="88" alt="Xperiun Data & Analytics Specialist" title="Clique para abrir o certificado — Formação em Análise de Dados (150h) · Xperiun / UNIFATEC" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="./assets/badge-anbima-cpa.png" height="88" alt="ANBIMA CPA-10" title="CPA-10 — ANBIMA" />
-  <!--
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="LINK_CREDENCIAL_PL300" target="_blank">
-    <img src="./assets/badge-pl300.png" height="88" alt="Microsoft Certified: Power BI Data Analyst Associate (PL-300)" title="Microsoft Certified: Power BI Data Analyst Associate (PL-300)" />
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="LINK_CREDENCIAL_DP600" target="_blank">
-    <img src="./assets/badge-dp600.png" height="88" alt="Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)" title="Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)" />
-  </a>
-  -->
 </p>
 
 <sub><b>Data & Analytics Specialist (150h)</b> · Xperiun / UNIFATEC &nbsp;|&nbsp; <b>CPA-10</b> · ANBIMA</sub>
