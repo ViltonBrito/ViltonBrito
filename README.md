@@ -28,10 +28,10 @@ Profissional focado em transformar dados em decisões estratégicas e automatiza
   <a href="./assets/certificado-xperiun.pdf" target="_blank">
     <img src="./assets/badge-xperiun.png" height="88" alt="Xperiun Data & Analytics Specialist" title="Clique para abrir o certificado — Formação em Análise de Dados (150h) · Xperiun / UNIFATEC" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/badge-anbima-cpa.png" height="88" alt="ANBIMA CPA-10" title="CPA-10 — ANBIMA" />
+  <img src="./assets/badge-anbima-cpa.png" height="88" alt="ANBIMA CPA" title="CPA — ANBIMA" />
 </p>
 
-<sub><b>Data & Analytics Specialist (150h)</b> · Xperiun / UNIFATEC &nbsp;|&nbsp; <b>CPA-10</b> · ANBIMA</sub>
+<sub><b>Data & Analytics Specialist (150h)</b> · Xperiun / UNIFATEC &nbsp;|&nbsp; <b>CPA</b> · ANBIMA</sub>
 ---
 ### 📬 Vamos nos conectar?
 
